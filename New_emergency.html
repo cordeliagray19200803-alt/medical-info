@@ -389,9 +389,7 @@
         閲覧後は必ず「閉じる」を押してください
         <span class="sub">（個人情報保護のため）</span>
       </p>
-      <button type="button" onclick="function closePage(){
-  window.location.href = "close.html";
-}">閉じる</button>
+      <button type="button" onclick="Close.Page()">閉じる</button>
     </div>
 
   </main>
@@ -399,10 +397,9 @@
   <a class="top" href="#top" aria-label="ページ上部へ戻る">↑</a>
 
 <script>
-function closePage() {
-  window.location.replace("close.html");
-}
-</script>
+function closePage(){
+  window.location.href = "close.html";
+}</script>
 
 
 <script>
