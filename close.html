@@ -1,10 +1,7 @@
 <!DOCTYPE html>
-<html lang="ja">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>閲覧終了</title>
-<script>window.location.replace("https://cordeliagray19200803-alt.github.io/New_Search/close.html");</script>
-</head>
-<body></body>
-</html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>ご協力ありがとうございました</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:white;font-family:sans-serif}main{margin:24px;padding:30px 22px;border:2px solid #d71920;border-radius:18px;text-align:center}h1{color:#b00020;font-size:1.55rem}</style></head><body><main><h1>ご協力ありがとうございました。</h1></main><audio id="voice" preload="auto" src="https://cordeliagray19200803-alt.github.io/New_Search/closeSound.wav"></audio><script>
+const destination='https://cordeliagray19200803-alt.github.io/New_Search/Search.html';
+let done=false;function finish(){if(done)return;done=true;location.replace(destination)}
+const audio=document.getElementById('voice');audio.addEventListener('ended',finish);setTimeout(finish,12000);
+audio.play().catch(()=>{if('speechSynthesis' in window){const msg=new SpeechSynthesisUtterance('ご協力ありがとうございました。');msg.lang='ja-JP';msg.onend=finish;msg.onerror=()=>setTimeout(finish,2500);speechSynthesis.speak(msg)}else{setTimeout(finish,2500)}});
+</script></body></html>
